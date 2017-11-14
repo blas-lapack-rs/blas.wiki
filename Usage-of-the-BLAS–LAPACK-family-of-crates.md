@@ -23,7 +23,7 @@ extern crate cblas;
 extern crate openblas_src;
 ```
 
-The following three sections list the available wrapper, binding, and implementation crates, respectively.
+The following three sections list the available wrapper, binding, and implementation crates.
 
 # Wrappers
 
