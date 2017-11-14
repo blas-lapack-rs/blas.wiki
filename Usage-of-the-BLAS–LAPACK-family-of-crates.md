@@ -6,7 +6,7 @@ There are three types of crates:
 * bindings, and
 * implementations.
 
-Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings without any significant overhead.
+Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings without any significant overhead. Implementations compile (if needed) and link to particular implementations of BLAS and LAPACK.
 
 # Wrappers
 
