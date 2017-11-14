@@ -1,4 +1,4 @@
-This pages explains how the BLAS/LAPACK family of crates is supposed to be used.
+This page explains how the BLAS/LAPACK family of crates is supposed to be used.
 
 # Implementations
 
