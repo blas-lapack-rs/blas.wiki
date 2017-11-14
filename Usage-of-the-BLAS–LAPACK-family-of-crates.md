@@ -1,5 +1,7 @@
 This page explains how the BLAS–LAPACK family of crates is supposed to be used.
 
+There are three types of crates: wrappers, bindings, and implementations. Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`.
+
 # Wrappers
 
 The following crates provide wrappers for BLAS and LAPACK:
