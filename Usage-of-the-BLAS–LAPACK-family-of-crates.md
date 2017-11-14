@@ -12,14 +12,14 @@ In order to be able to work with the chosen wrapper/binding crate, one has to ch
 
 ```toml
 [dependencies]
-cblas = "0.1"
+blas = "0.19"
 openblas-src = "0.5"
 ```
 
 Remember to mention the implementation crate in the source code as well. For instance, `main.rs` or `lib.rs` might look as follows: 
 
 ```rust
-extern crate cblas;
+extern crate blas;
 extern crate openblas_src;
 ```
 
