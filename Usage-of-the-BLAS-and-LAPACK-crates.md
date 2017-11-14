@@ -20,7 +20,7 @@ The following crates provide bindings to BLAS and LAPACK:
 
 # Wrappers
 
-The following crates provide wrappers for the BLAS and LAPACK bindings:
+The following crates provide wrappers for BLAS and LAPACK:
 
 * [blas][blas-repository-url] [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
 
