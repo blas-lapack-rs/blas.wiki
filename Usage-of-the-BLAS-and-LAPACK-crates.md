@@ -5,7 +5,9 @@ This pages explains how the BLAS/LAPACK family of crates is supposed to be used.
 The following crates provide implementations of BLAS and LAPACK:
 
 * [accelerate-src](https://crates.io/crates/accelerate-src)
+
 * [netlib-src](https://crates.io/crates/netlib-src)
+
 * [openblas-src](https://crates.io/crates/openblas-src)
 
 # Bindings
@@ -13,14 +15,16 @@ The following crates provide implementations of BLAS and LAPACK:
 The following crates provide bindings to BLAS and LAPACK:
 
 * blas-sys [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url]
+
 * lapack-sys [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url]
 
 # Wrappers
 
 The following crates provide wrappers for the BLAS and LAPACK bindings:
 
-* [blas](https://crates.io/crates/blas)
-* [lapack](https://crates.io/crates/lapack)
+* blas [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
+
+* lapack [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url]
 
 [blas-sys-build-img]: https://travis-ci.org/stainless-steel/blas-sys.svg?branch=master
 [blas-sys-build-url]: https://travis-ci.org/stainless-steel/blas-sys
@@ -35,3 +39,17 @@ The following crates provide wrappers for the BLAS and LAPACK bindings:
 [lapack-sys-documentation-url]: https://docs.rs/lapack-sys
 [lapack-sys-package-img]: https://img.shields.io/crates/v/lapack-sys.svg
 [lapack-sys-package-url]: https://crates.io/crates/lapack-sys
+
+[blas-build-img]: https://travis-ci.org/stainless-steel/blas.svg?branch=master
+[blas-build-url]: https://travis-ci.org/stainless-steel/blas
+[blas-documentation-img]: https://docs.rs/blas/badge.svg
+[blas-documentation-url]: https://docs.rs/blas
+[blas-package-img]: https://img.shields.io/crates/v/blas.svg
+[blas-package-url]: https://crates.io/crates/blas
+
+[lapack-build-img]: https://travis-ci.org/stainless-steel/lapack.svg?branch=master
+[lapack-build-url]: https://travis-ci.org/stainless-steel/lapack
+[lapack-documentation-img]: https://docs.rs/lapack/badge.svg
+[lapack-documentation-url]: https://docs.rs/lapack
+[lapack-package-img]: https://img.shields.io/crates/v/lapack.svg
+[lapack-package-url]: https://crates.io/crates/lapack
