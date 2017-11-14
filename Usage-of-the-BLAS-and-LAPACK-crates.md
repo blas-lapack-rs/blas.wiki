@@ -4,27 +4,27 @@ This pages explains how the BLAS/LAPACK family of crates is supposed to be used.
 
 The following crates provide implementations of BLAS and LAPACK:
 
-* [accelerate-src](accelerate-src-repository-url) [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url]
+* [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url]
 
-* [netlib-src](netlib-src-repository-url) [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url]
+* [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url]
 
-* [openblas-src](openblas-src-repository-url) [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] 
+* [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] 
 
 # Bindings
 
 The following crates provide bindings to BLAS and LAPACK:
 
-* [blas-sys](blas-sys-repository-url) [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url]
+* [blas-sys][blas-sys-repository-url] [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url]
 
-* [lapack-sys](lapack-sys-repository-url) [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url]
+* [lapack-sys][lapack-sys-repository-url] [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url]
 
 # Wrappers
 
 The following crates provide wrappers for the BLAS and LAPACK bindings:
 
-* [blas](blas-repository-url) [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
+* [blas][blas-repository-url] [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
 
-* [lapack](lapack-repository-url) [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url]
+* [lapack][lapack-repository-url] [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url]
 
 [accelerate-src-build-img]: https://travis-ci.org/strawlab/accelerate-src.svg?branch=master
 [accelerate-src-build-url]: https://travis-ci.org/strawlab/accelerate-src
