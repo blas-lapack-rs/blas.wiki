@@ -12,6 +12,8 @@ The following crates provide wrappers for BLAS and LAPACK:
 
 * [lapacke][lapacke-repository-url] [![Package][lapacke-package-img]][lapacke-package-url] [![Documentation][lapacke-documentation-img]][lapacke-documentation-url] [![Build][lapacke-build-img]][lapacke-build-url] (C)
 
+`blas` and `cblas` contain BLAS functions, whereas `lapack` and `lapacke` contain LAPACK functions. `blas` and `lapack` contain Fortran functions, whereas `cblas` and `lapacke` contain C functions.
+
 # Bindings
 
 The following crates provide bindings to BLAS and LAPACK:
