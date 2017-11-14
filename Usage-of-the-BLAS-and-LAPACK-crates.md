@@ -4,11 +4,11 @@ This pages explains how the BLAS/LAPACK family of crates is supposed to be used.
 
 The following crates provide implementations of BLAS and LAPACK:
 
-* [accelerate-src](https://crates.io/crates/accelerate-src)
+* accelerate-src [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url]
 
-* [netlib-src](https://crates.io/crates/netlib-src)
+* netlib-src [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url]
 
-* [openblas-src](https://crates.io/crates/openblas-src)
+* openblas-src [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] 
 
 # Bindings
 
@@ -25,6 +25,21 @@ The following crates provide wrappers for the BLAS and LAPACK bindings:
 * blas [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
 
 * lapack [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url]
+
+[accelerate-src-build-img]: https://travis-ci.org/strawlab/accelerate-src.svg?branch=master
+[accelerate-src-build-url]: https://travis-ci.org/strawlab/accelerate-src
+[accelerate-src-package-img]: https://img.shields.io/crates/v/accelerate-src.svg
+[accelerate-src-package-url]: https://crates.io/crates/accelerate-src
+
+[netlib-src-build-img]: https://travis-ci.org/cmr/netlib-src.svg?branch=master
+[netlib-src-build-url]: https://travis-ci.org/cmr/netlib-src
+[netlib-src-package-img]: https://img.shields.io/crates/v/netlib-src.svg
+[netlib-src-package-url]: https://crates.io/crates/netlib-src
+
+[openblas-src-build-img]: https://travis-ci.org/cmr/openblas-src.svg?branch=master
+[openblas-src-build-url]: https://travis-ci.org/cmr/openblas-src
+[openblas-src-package-img]: https://img.shields.io/crates/v/openblas-src.svg
+[openblas-src-package-url]: https://crates.io/crates/openblas-src
 
 [blas-sys-build-img]: https://travis-ci.org/stainless-steel/blas-sys.svg?branch=master
 [blas-sys-build-url]: https://travis-ci.org/stainless-steel/blas-sys
