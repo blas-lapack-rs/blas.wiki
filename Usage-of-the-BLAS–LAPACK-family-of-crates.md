@@ -14,25 +14,25 @@ The following crates provide implementations of BLAS and LAPACK:
 
 The following crates provide bindings to BLAS and LAPACK:
 
-* [blas-sys][blas-sys-repository-url] [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url]
+* [blas-sys][blas-sys-repository-url] [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url] (Fortran)
 
-* [cblas-sys][blas-sys-repository-url] [![Package][cblas-sys-package-img]][cblas-sys-package-url] [![Documentation][cblas-sys-documentation-img]][cblas-sys-documentation-url] [![Build][cblas-sys-build-img]][cblas-sys-build-url]
+* [cblas-sys][blas-sys-repository-url] [![Package][cblas-sys-package-img]][cblas-sys-package-url] [![Documentation][cblas-sys-documentation-img]][cblas-sys-documentation-url] [![Build][cblas-sys-build-img]][cblas-sys-build-url] (C)
 
-* [lapack-sys][lapack-sys-repository-url] [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url]
+* [lapack-sys][lapack-sys-repository-url] [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url] (Fortran)
 
-* [lapacke-sys][lapack-sys-repository-url] [![Package][lapacke-sys-package-img]][lapacke-sys-package-url] [![Documentation][lapacke-sys-documentation-img]][lapacke-sys-documentation-url] [![Build][lapacke-sys-build-img]][lapacke-sys-build-url]
+* [lapacke-sys][lapack-sys-repository-url] [![Package][lapacke-sys-package-img]][lapacke-sys-package-url] [![Documentation][lapacke-sys-documentation-img]][lapacke-sys-documentation-url] [![Build][lapacke-sys-build-img]][lapacke-sys-build-url] (C)
 
 # Wrappers
 
 The following crates provide wrappers for BLAS and LAPACK:
 
-* [blas][blas-repository-url] [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url]
+* [blas][blas-repository-url] [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url] (Fortran)
 
-* [cblas][cblas-repository-url] [![Package][cblas-package-img]][cblas-package-url] [![Documentation][cblas-documentation-img]][cblas-documentation-url] [![Build][cblas-build-img]][cblas-build-url]
+* [cblas][cblas-repository-url] [![Package][cblas-package-img]][cblas-package-url] [![Documentation][cblas-documentation-img]][cblas-documentation-url] [![Build][cblas-build-img]][cblas-build-url] (C)
 
-* [lapack][lapack-repository-url] [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url]
+* [lapack][lapack-repository-url] [![Package][lapack-package-img]][lapack-package-url] [![Documentation][lapack-documentation-img]][lapack-documentation-url] [![Build][lapack-build-img]][lapack-build-url] (Fortran)
 
-* [lapacke][lapacke-repository-url] [![Package][lapacke-package-img]][lapacke-package-url] [![Documentation][lapacke-documentation-img]][lapacke-documentation-url] [![Build][lapacke-build-img]][lapacke-build-url]
+* [lapacke][lapacke-repository-url] [![Package][lapacke-package-img]][lapacke-package-url] [![Documentation][lapacke-documentation-img]][lapacke-documentation-url] [![Build][lapacke-build-img]][lapacke-build-url] (C)
 
 [accelerate-src-build-img]: https://travis-ci.org/strawlab/accelerate-src.svg?branch=master
 [accelerate-src-build-url]: https://travis-ci.org/strawlab/accelerate-src
