@@ -23,6 +23,8 @@ extern crate cblas;
 extern crate openblas_src;
 ```
 
+The following three sections list the available wrapper, binding, and implementation crates, respectively.
+
 # Wrappers
 
 The following crates provide wrappers for BLAS and LAPACK:
