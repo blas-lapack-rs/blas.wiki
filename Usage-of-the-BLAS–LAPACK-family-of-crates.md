@@ -26,6 +26,8 @@ The following crates provide bindings to BLAS and LAPACK:
 
 * [lapacke-sys][lapack-sys-repository-url] [![Package][lapacke-sys-package-img]][lapacke-sys-package-url] [![Documentation][lapacke-sys-documentation-img]][lapacke-sys-documentation-url] [![Build][lapacke-sys-build-img]][lapacke-sys-build-url] (C)
 
+The separation here is analogous to the one described in the preceding section.
+
 # Implementations
 
 The following crates provide implementations of BLAS and LAPACK:
