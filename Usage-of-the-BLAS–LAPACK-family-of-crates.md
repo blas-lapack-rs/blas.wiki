@@ -8,7 +8,7 @@ There are three types of crates:
 
 Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings, which practically has no significant overhead. Implementations compile (if needed) and link to particular implementations of BLAS and LAPACK.
 
-In order to be able to actually work with the chosen wrapper/binding crate, one has to choose an implementation as well and add it to the dependencies list in `Cargo.toml` along with the wrapper/binding crate. For instance, `Cargo.toml` might look as follows:
+In order to be able to actually work with the chosen wrapper/binding crate, one has to choose an implementation as well and add it to the `dependencies` list in `Cargo.toml` along with the wrapper/binding crate. For instance, `Cargo.toml` might look as follows:
 
 ```toml
 [dependencies]
