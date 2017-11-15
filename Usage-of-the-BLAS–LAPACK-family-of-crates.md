@@ -57,11 +57,11 @@ The separation here is analogous to the one described in the previous section.
 
 The following crates provide implementations of BLAS and LAPACK:
 
-* [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url]
+* [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] (Apple’s [Accelerate framework][accelerate-url], macOS only, no LAPACKE)
 
-* [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url]
+* [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] (Netlib’s [reference implementation][netlib-url])
 
-* [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] 
+* [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS][openblas-url])
 
 [blas-build-img]: https://travis-ci.org/stainless-steel/blas.svg?branch=master
 [blas-build-url]: https://travis-ci.org/stainless-steel/blas
@@ -144,3 +144,7 @@ The following crates provide implementations of BLAS and LAPACK:
 [openblas-src-package-img]: https://img.shields.io/crates/v/openblas-src.svg
 [openblas-src-package-url]: https://crates.io/crates/openblas-src
 [openblas-src-repository-url]: https://github.com/cmr/openblas-src
+
+[accelerate-url]: https://developer.apple.com/reference/accelerate
+[netlib-url]: http://www.netlib.org/
+[openblas-url]: http://www.openblas.net/
