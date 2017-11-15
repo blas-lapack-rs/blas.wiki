@@ -59,7 +59,7 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] (Apple’s [Accelerate framework][accelerate-url], no LAPACKE)
 
-* [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] (Netlib’s [reference implementation][netlib-url])
+* [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib][netlib-url]’s reference implementation)
 
 * [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS][openblas-url])
 
