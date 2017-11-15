@@ -61,7 +61,7 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib][netlib-url]’s reference implementation)
 
-* [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS][openblas-url])
+* [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS][openblas-url]’s implementation)
 
 [blas-build-img]: https://travis-ci.org/stainless-steel/blas.svg?branch=master
 [blas-build-url]: https://travis-ci.org/stainless-steel/blas
