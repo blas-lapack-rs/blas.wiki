@@ -49,7 +49,7 @@ The following crates provide bindings to BLAS and LAPACK:
 
 * [lapack-sys][lapack-sys-repository-url] [![Package][lapack-sys-package-img]][lapack-sys-package-url] [![Documentation][lapack-sys-documentation-img]][lapack-sys-documentation-url] [![Build][lapack-sys-build-img]][lapack-sys-build-url] (Fortran)
 
-* [lapacke-sys][lapack-sys-repository-url] [![Package][lapacke-sys-package-img]][lapacke-sys-package-url] [![Documentation][lapacke-sys-documentation-img]][lapacke-sys-documentation-url] [![Build][lapacke-sys-build-img]][lapacke-sys-build-url] (C)
+* [lapacke-sys][lapacke-sys-repository-url] [![Package][lapacke-sys-package-img]][lapacke-sys-package-url] [![Documentation][lapacke-sys-documentation-img]][lapacke-sys-documentation-url] [![Build][lapacke-sys-build-img]][lapacke-sys-build-url] (C)
 
 The separation here is analogous to the one described in the previous section.
 
