@@ -1,4 +1,4 @@
-This page explains how the BLAS–LAPACK family of crates is supposed to be used.
+This page explains how the [BLAS]–[LAPACK] family of crates is supposed to be used.
 
 There are three types of crates:
 
@@ -62,6 +62,9 @@ The following crates provide implementations of BLAS and LAPACK:
 * [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib])
 
 * [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
+
+[blas]: https://en.wikipedia.org/wiki/BLAS
+[lapack]: https://en.wikipedia.org/wiki/LAPACK
 
 [blas-build-img]: https://travis-ci.org/stainless-steel/blas.svg?branch=master
 [blas-build-url]: https://travis-ci.org/stainless-steel/blas
