@@ -57,7 +57,7 @@ The separation here is analogous to the one described in the previous section.
 
 The following crates provide implementations of BLAS and LAPACK:
 
-* [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] (Apple’s [Accelerate framework][accelerate-url], macOS only, no LAPACKE)
+* [accelerate-src][accelerate-src-repository-url] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] (Apple’s [Accelerate framework][accelerate-url], macOS only)
 
 * [netlib-src][netlib-src-repository-url] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] (Netlib’s [reference implementation][netlib-url])
 
